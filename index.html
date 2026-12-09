@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Account Creation</title>
+</head>
+<body>
+
+  <h1>Register - Create Account</h1>
+
+  <form>
+    <table cellpadding="6" cellspacing="0">
+      <tr>
+        <td align="right" width="140"><font color="red">*</font>Your Name</td>
+        <td><input type="text" name="name" size="35"></td>
+      </tr>
+
+      <tr>
+        <td align="right"><font color="red">*</font>E-Mail ID</td>
+        <td><input type="email" name="email" size="50"></td>
+      </tr>
+
+      <tr>
+        <td align="right"><font color="red">*</font>Alternate<br>E-Mail ID</td>
+        <td><input type="email" name="alt_email" size="50"></td>
+      </tr>
+
+      <tr>
+        <td></td>
+        <td>Country Code &nbsp;-&nbsp; City Code &nbsp;-&nbsp; Phone Number</td>
+      </tr>
+
+      <tr>
+        <td align="right">Your Phone</td>
+        <td>
+          <input type="text" name="country_code" size="8"> -
+          <input type="text" name="city_code" size="8"> -
+          <input type="text" name="phone_number" size="8">
+        </td>
+      </tr>
+
+      <tr>
+        <td align="right">Mobile Phone</td>
+        <td><input type="tel" name="mobile" size="35"></td>
+      </tr>
+
+      <tr>
+        <td align="right"><font color="red">*</font>Your Postal<br>Address</td>
+        <td><textarea name="address" rows="5" cols="48"></textarea></td>
+      </tr>
+
+      <tr>
+        <td align="right"><font color="red">*</font>Country</td>
+        <td>
+          <select name="country">
+            <option value="">----------Select One----------</option>
+            <option value="thailand">Thailand</option>
+            <option value="myanmar">Myanmar</option>
+            <option value="other">Other</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td align="right"><font color="red">*</font>Password</td>
+        <td><input type="password" required name="password" size="25"></td>
+      </tr>
+
+      <tr>
+        <td align="right"><font color="red">*</font>Re - Enter<br>Password</td>
+        <td><input type="password" required name="repassword" size="25"></td>
+      </tr>
+
+      <tr>
+        <td></td>
+        <td>
+          <input type="checkbox" name="terms" id="terms" required>
+          <label for="terms"><b>I accept the <a href="#">Terms of Use</a></b></label>
+        </td>
+      </tr>
+
+      <tr>
+        <td></td>
+        <td>
+          <input type="submit" value="Continue >>">
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+</body>
+</html>
